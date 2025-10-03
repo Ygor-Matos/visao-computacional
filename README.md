@@ -20,7 +20,7 @@ Análise de Emoções Faciais e Detecção de Animais (v2):
 ### 1. Clonando o Repositório
 Clone o repositório do projeto para o seu ambiente local usando o comando
  bash
-git clone https://github.com/Compass-pb-aws-2024-MAIO-A/sprint-8-pb-aws-maio
+git clone https://github.com/Ygor-Matos/visao-computacional
 
 
 
@@ -102,7 +102,7 @@ functions:
 
 ## Estrutura do Projeto
 ```bash
-/SPRINT-8-PB-AWS-MAIO/
+/visao-computacional/
 │
 ├── assets/
 │   └── arquitetura-base.jpg
@@ -240,4 +240,4 @@ Após o deploy, as seguintes rotas estarão disponíveis:
 - **[Naira Miriam](https://github.com/NairaMiriam02)**
 - **[Ytallo Pereira](https://github.com/YtalloPereira)**
 
-*Link do Repositório*: [https://github.com/Compass-pb-aws-2024-MAIO-A/sprint-8-pb-aws-maio](https://github.com/Compass-pb-aws-2024-MAIO-A/sprint-8-pb-aws-maio) 
+*Link do Repositório*: [https://github.com/Ygor-Matos/visao-computacional](https://github.com/Ygor-Matos/visao-computacional) 
